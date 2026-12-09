@@ -77,3 +77,21 @@
     if (event.target === dialog) dialog.close();
   });
 })();
+
+(() => {
+  const dialog = document.querySelector('#contact');
+  if (!dialog) return;
+
+  document.querySelectorAll('a[href="#contact"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.defaultPrevented) return;
+      event.preventDefault();
+      dialog.showModal();
+    });
+  });
+
+  dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+})();
