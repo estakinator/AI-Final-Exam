@@ -562,6 +562,9 @@ h3,
         grid-template-columns: 1fr auto;
     }
 
+    .site-footer > .site-logo { grid-row: 1; grid-column: 1; justify-self: start; }
+    .site-footer > .footer-socials { grid-row: 1; grid-column: 2; justify-self: end; }
+
     .site-footer p {
         display: none;
     }
