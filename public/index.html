@@ -7,7 +7,7 @@
     <meta name="description" content="Stories, discoveries, and perspectives from across the universe.">
     <title>Ali | Space Exploration</title>
     <link rel="stylesheet" href="style.css">
-    <script src="/script.js" defer></script>
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -15,7 +15,7 @@
         <a class="site-logo" href="#home" aria-label="Ali home">Ali</a>
         <nav aria-label="Main navigation">
             <ul>
-          <li><a href="#projects">Projects</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -31,14 +31,14 @@
                 <p class="eyebrow">A wider view of our universe</p>
                 <h1 id="hero-title">The next frontier is out there.</h1>
                 <p>Follow the people, missions, and ideas taking us farther into space.</p>
-          <a class="button" href="#projects">Explore the latest</a>
+                <a class="button" href="#projects">Explore the latest</a>
             </div>
         </section>
 
-      <section class="stories" id="projects" aria-labelledby="projects-title">
+        <section class="stories" id="projects" aria-labelledby="projects-title">
             <div class="section-heading">
-          <p class="eyebrow">Our work</p>
-          <h2 id="projects-title">Projects</h2>
+                <p class="eyebrow">Our work</p>
+                <h2 id="projects-title">Projects</h2>
             </div>
             <div class="article-grid">
                 <article class="article-card">
@@ -73,6 +73,14 @@
                 </article>
             </div>
         </section>
+
+        <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+            <button class="dialog-close" type="button" aria-label="Close project details">&times;</button>
+            <p class="article-category" id="dialog-category"></p>
+            <h2 id="dialog-title"></h2>
+            <p id="dialog-description"></p>
+            <p id="dialog-extra"></p>
+        </dialog>
 
         <section class="about" id="about" aria-labelledby="about-title">
             <div class="about-content">
