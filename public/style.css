@@ -342,6 +342,14 @@ h3,
     max-width: 650px;
 }
 
+.about-title-accent {
+    color: var(--glow);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: -.02em;
+}
+
 .about-content>p:not(.eyebrow) {
     max-width: 590px;
     margin: 1.25rem 0;
@@ -404,9 +412,12 @@ h3,
     align-items: center;
     justify-content: space-between;
     gap: 2rem;
+    margin: 2rem clamp(1.25rem, 5vw, 5rem);
     padding: clamp(4rem, 8vw, 6.5rem) clamp(1.25rem, 8vw, 8rem);
-    border-top: 1px solid var(--line);
-    background: radial-gradient(ellipse at 85% 50%, rgba(75, 62, 159, .16), transparent 42%);
+    border: 1px solid rgba(156, 140, 255, .42);
+    border-radius: 1rem;
+    background: radial-gradient(ellipse at 85% 50%, rgba(75, 62, 159, .2), transparent 42%), #11162a;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, .18);
 }
 .contact-section-copy { max-width: 650px; }
 .contact-section h2 { margin: .35rem 0 0; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; letter-spacing: -.04em; }
