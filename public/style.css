@@ -58,9 +58,44 @@ h3,
 }
 
 .site-logo {
+    position: relative;
+    display: inline-block;
+    padding-left: 2.15rem;
     font-size: 1.5rem;
     font-weight: 700;
-    letter-spacing: .08em;
+    letter-spacing: .14em;
+    color: #c8c4ff;
+    background: linear-gradient(100deg, #eeeaff 12%, #aaa0ff 62%, #79dce9);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.site-logo::before,
+.site-logo::after {
+    position: absolute;
+    top: 50%;
+    left: .15rem;
+    content: '';
+    pointer-events: none;
+}
+
+.site-logo::before {
+    z-index: 1;
+    width: 1.05rem;
+    height: 1.05rem;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background: radial-gradient(circle at 32% 28%, #f8f3ff, #a89aff 42%, #6456c5 76%);
+    box-shadow: 0 0 12px rgba(156, 140, 255, .72);
+}
+
+.site-logo::after {
+    width: 1.8rem;
+    height: .72rem;
+    transform: translate(-.18rem, -50%) rotate(-28deg);
+    border: 1px solid #70dce8;
+    border-radius: 50%;
+    box-shadow: 0 0 7px rgba(93, 216, 232, .35);
 }
 
 .site-header ul {
