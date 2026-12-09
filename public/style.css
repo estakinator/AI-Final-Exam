@@ -492,6 +492,12 @@ h3,
     .article-copy { flex: 1; }
 }
 
+@media (min-width: 901px) {
+    .article-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+    .article-card > img { height: 100%; min-height: 240px; }
+    .article-copy { align-self: center; }
+}
+
 @media (max-width: 560px) {
     .site-header {
         padding: 1rem 1.2rem;
